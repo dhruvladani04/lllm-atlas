@@ -2,7 +2,7 @@
   "_meta": {
     "source_id": "epoch",
     "source_url": "https://epoch.ai/data/benchmark_data.zip",
-    "fetched_at": "2026-12-16T02:06:14.302Z",
+    "fetched_at": "2026-12-16T16:56:01.130Z",
     "record_count": 59,
     "status": "ok"
   },
@@ -34,6 +34,15 @@
           "display_name": null,
           "score": 0.865530303030303,
           "release_date": "2026-04-02",
+          "organization": "Google DeepMind",
+          "harness": null,
+          "source_link": null
+        },
+        {
+          "model_version": "gemma-4-31B-it-qat-w4a16-ct",
+          "display_name": null,
+          "score": 0.8516414141414141,
+          "release_date": "2026-06-05",
           "organization": "Google DeepMind",
           "harness": null,
           "source_link": null
@@ -4836,6 +4845,24 @@
           "source_link": null
         },
         {
+          "model_version": "gemma-4-31B-it-qat-w4a16-ct",
+          "display_name": null,
+          "score": 0.3087719298245614,
+          "release_date": "2026-06-05",
+          "organization": "Google DeepMind",
+          "harness": null,
+          "source_link": null
+        },
+        {
+          "model_version": "gemma-4-31B-it-self-hosted",
+          "display_name": null,
+          "score": 0.4,
+          "release_date": "2026-04-02",
+          "organization": "Google DeepMind",
+          "harness": null,
+          "source_link": null
+        },
+        {
           "model_version": "muse-ember-1.1_max",
           "display_name": null,
           "score": 0.8,
@@ -6080,6 +6107,24 @@
           "score": 1,
           "release_date": "2026-12-11",
           "organization": "OpenAI",
+          "harness": null,
+          "source_link": null
+        },
+        {
+          "model_version": "gemma-4-31B-it-qat-w4a16-ct",
+          "display_name": null,
+          "score": 0.04878048780487805,
+          "release_date": "2026-06-05",
+          "organization": "Google DeepMind",
+          "harness": null,
+          "source_link": null
+        },
+        {
+          "model_version": "gemma-4-31B-it-self-hosted",
+          "display_name": null,
+          "score": 0.04878048780487805,
+          "release_date": "2026-04-02",
+          "organization": "Google DeepMind",
           "harness": null,
           "source_link": null
         },
@@ -7936,6 +7981,15 @@
           "display_name": null,
           "score": 0.8444444444444444,
           "release_date": "2026-04-02",
+          "organization": "Google DeepMind",
+          "harness": null,
+          "source_link": null
+        },
+        {
+          "model_version": "gemma-4-31B-it-qat-w4a16-ct",
+          "display_name": null,
+          "score": 0.8166666666666667,
+          "release_date": "2026-06-05",
           "organization": "Google DeepMind",
           "harness": null,
           "source_link": null
@@ -10962,6 +11016,15 @@
           "source_link": null
         },
         {
+          "model_version": "gemma-4-31B-it-qat-w4a16-ct",
+          "display_name": null,
+          "score": 0.102,
+          "release_date": "2026-06-05",
+          "organization": "Google DeepMind",
+          "harness": null,
+          "source_link": null
+        },
+        {
           "model_version": "muse-ember-1.1_max",
           "display_name": null,
           "score": 0.296,
@@ -11646,15 +11709,6 @@
           "source_link": null
         },
         {
-          "model_version": "gemma-4-31b-it",
-          "display_name": null,
-          "score": 0.104,
-          "release_date": "2026-04-02",
-          "organization": "Google DeepMind",
-          "harness": null,
-          "source_link": null
-        },
-        {
           "model_version": "gemini-3-flash-preview_high",
           "display_name": null,
           "score": 0.668,
@@ -12035,6 +12089,15 @@
           "score": 0.85,
           "release_date": "2026-12-11",
           "organization": "OpenAI",
+          "harness": null,
+          "source_link": null
+        },
+        {
+          "model_version": "gemma-4-31B-it-qat-w4a16-ct",
+          "display_name": null,
+          "score": 0.13,
+          "release_date": "2026-06-05",
+          "organization": "Google DeepMind",
           "harness": null,
           "source_link": null
         },
@@ -14072,6 +14135,15 @@
           "score": 0.33,
           "release_date": "2026-12-08",
           "organization": "Meta AI",
+          "harness": null,
+          "source_link": null
+        },
+        {
+          "model_version": "gemma-4-31B-it-qat-w4a16-ct",
+          "display_name": null,
+          "score": 0.13,
+          "release_date": "2026-06-05",
+          "organization": "Google DeepMind",
           "harness": null,
           "source_link": null
         },
@@ -52317,6 +52389,15 @@
       },
       "rows": [
         {
+          "model_version": "claude-fable-5-2_max",
+          "display_name": null,
+          "score": 0.16999999999999998,
+          "release_date": "2026-11-09",
+          "organization": "Anthropic",
+          "harness": null,
+          "source_link": null
+        },
+        {
           "model_version": "gpt-6.2-sol_max",
           "display_name": null,
           "score": 0.19833333333333333,
@@ -52394,15 +52475,6 @@
           "score": 0.41333333333333333,
           "release_date": "2026-11-17",
           "organization": "OpenAI",
-          "harness": null,
-          "source_link": null
-        },
-        {
-          "model_version": "claude-fable-5-2_max",
-          "display_name": null,
-          "score": 0.15333333333333332,
-          "release_date": "2026-11-09",
-          "organization": "Anthropic",
           "harness": null,
           "source_link": null
         },

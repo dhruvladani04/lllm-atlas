@@ -2,7 +2,7 @@
   "_meta": {
     "source_id": "openrouter",
     "source_url": "https://openrouter.ai/api/v1/models",
-    "fetched_at": "2026-12-16T02:06:14.302Z",
+    "fetched_at": "2026-12-16T16:56:01.130Z",
     "record_count": 473,
     "status": "ok"
   },
@@ -53,8 +53,8 @@
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
       "context_length": 1048576,
       "pricing": {
-        "prompt": "0.0000003",
-        "completion": "0.0000012"
+        "prompt": "0.00000015",
+        "completion": "0.0000006"
       }
     },
     {
@@ -98,13 +98,13 @@
       }
     },
     {
-      "id": "meta/muse-ember-1.1:free",
+      "id": "meta/muse-ember-1.1",
       "canonical_slug": "meta/muse-ember-1.1-20261208",
-      "name": "Meta: Muse Ember 1.1 (free)",
+      "name": "Meta: Muse Ember 1.1",
       "context_length": 1048576,
       "pricing": {
-        "prompt": "0",
-        "completion": "0"
+        "prompt": "0.00000007",
+        "completion": "0.00000035"
       }
     },
     {
@@ -773,8 +773,8 @@
       "name": "MiniMax: MiniMax M3.1 Flash",
       "context_length": 1048576,
       "pricing": {
-        "prompt": "0.00000015",
-        "completion": "0.0000006"
+        "prompt": "0.000000075",
+        "completion": "0.0000003"
       }
     },
     {
@@ -783,8 +783,8 @@
       "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
       "context_length": 1048576,
       "pricing": {
-        "prompt": "0.000000036",
-        "completion": "0.0000005"
+        "prompt": "0.000000045",
+        "completion": "0.00000025"
       }
     },
     {
@@ -1313,8 +1313,8 @@
       "name": "DeepSeek: DeepSeek Pro Latest",
       "context_length": 1048576,
       "pricing": {
-        "prompt": "0.00000132",
-        "completion": "0.00000396"
+        "prompt": "0.00000066",
+        "completion": "0.00000198"
       }
     },
     {
@@ -1323,8 +1323,8 @@
       "name": "DeepSeek: DeepSeek Flash Latest",
       "context_length": 1048576,
       "pricing": {
-        "prompt": "0.0000003",
-        "completion": "0.0000012"
+        "prompt": "0.00000015",
+        "completion": "0.0000006"
       }
     },
     {
@@ -1803,8 +1803,8 @@
       "name": "DeepSeek: DeepSeek V4 Pro 0813",
       "context_length": 1048576,
       "pricing": {
-        "prompt": "0.00000132",
-        "completion": "0.00000396"
+        "prompt": "0.00000066",
+        "completion": "0.00000198"
       }
     },
     {
@@ -2713,8 +2713,8 @@
       "name": "DeepSeek: DeepSeek V4 Pro 0423",
       "context_length": 1048576,
       "pricing": {
-        "prompt": "0.00000057136",
-        "completion": "0.0000015451"
+        "prompt": "0.00000082655",
+        "completion": "0.0000015369"
       }
     },
     {
@@ -2803,8 +2803,8 @@
       "name": "Google: Gemma 4 26B A4B ",
       "context_length": 262144,
       "pricing": {
-        "prompt": "0.0000000765",
-        "completion": "0.0000002295"
+        "prompt": "0.00000009",
+        "completion": "0.00000027"
       }
     },
     {
@@ -3033,8 +3033,8 @@
       "name": "Qwen: Qwen3.5-9B",
       "context_length": 262144,
       "pricing": {
-        "prompt": "0.000000071",
-        "completion": "0.000000104"
+        "prompt": "0.000000085",
+        "completion": "0.000000125"
       }
     },
     {
@@ -3113,8 +3113,8 @@
       "name": "Qwen: Qwen3.5-35B-A3B",
       "context_length": 262144,
       "pricing": {
-        "prompt": "0.00000015",
-        "completion": "0.000001"
+        "prompt": "0.000000065",
+        "completion": "0.00000075"
       }
     },
     {
@@ -3763,8 +3763,8 @@
       "name": "Qwen: Qwen3 VL 235B A22B Instruct",
       "context_length": 262144,
       "pricing": {
-        "prompt": "0.0000002",
-        "completion": "0.00000088"
+        "prompt": "0.00000021",
+        "completion": "0.0000019"
       }
     },
     {
@@ -3793,7 +3793,7 @@
       "name": "Qwen: Qwen3 Next 80B A3B Instruct",
       "context_length": 262144,
       "pricing": {
-        "prompt": "0.00000009",
+        "prompt": "0.0000001",
         "completion": "0.0000011"
       }
     },
