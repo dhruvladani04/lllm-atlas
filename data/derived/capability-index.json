@@ -3,7 +3,7 @@
   "source": {
     "source_id": "epoch-eci",
     "source_url": "https://epoch.ai/data/benchmark_data.zip",
-    "fetched_at": "2026-12-18T12:20:31.924Z",
+    "fetched_at": "2026-12-19T11:44:40.701Z",
     "licence": "CC BY 4.0",
     "attribution": "Epoch AI, 'Capabilities & Benchmarking'. Published online at epoch.ai. Retrieved from 'https://epoch.ai/benchmarks'. CC BY 4.0."
   },
@@ -11,9 +11,9 @@
     {
       "model": "GPT-6 Astra",
       "display_name": "GPT-6 Astra",
-      "eci": 168.71,
-      "eci_ci_low": 166.02,
-      "eci_ci_high": 171.79,
+      "eci": 169.14,
+      "eci_ci_low": 166.38,
+      "eci_ci_high": 172.22,
       "date": "2026-09-03",
       "organization": "OpenAI",
       "model_id": "openai/gpt-6-astra"
@@ -21,9 +21,9 @@
     {
       "model": "GPT-6.1 Sol",
       "display_name": "GPT-6.1 Sol",
-      "eci": 167.9,
-      "eci_ci_low": 165.25,
-      "eci_ci_high": 170.86,
+      "eci": 168.29,
+      "eci_ci_low": 165.57,
+      "eci_ci_high": 171.34,
       "date": "2026-09-29",
       "organization": "OpenAI",
       "model_id": "openai/gpt-6.1-sol"
@@ -31,9 +31,9 @@
     {
       "model": "Claude Opus 5.5",
       "display_name": "Claude Opus 5.5",
-      "eci": 167.79,
-      "eci_ci_low": 165.2,
-      "eci_ci_high": 170.73,
+      "eci": 168.18,
+      "eci_ci_low": 165.52,
+      "eci_ci_high": 171.17,
       "date": "2026-09-22",
       "organization": "Anthropic",
       "model_id": "anthropic/claude-opus-5-5"
@@ -41,9 +41,9 @@
     {
       "model": "Claude Fable 5.1",
       "display_name": "Claude Fable 5.1",
-      "eci": 166.05,
-      "eci_ci_low": 163.65,
-      "eci_ci_high": 168.8,
+      "eci": 166.36,
+      "eci_ci_low": 163.81,
+      "eci_ci_high": 169.15,
       "date": "2026-09-01",
       "organization": "Anthropic",
       "model_id": "anthropic/claude-fable-5.1"
@@ -51,9 +51,9 @@
     {
       "model": "Claude Sonnet 5.5",
       "display_name": "Claude Sonnet 5.5",
-      "eci": 165.74,
-      "eci_ci_low": 163.24,
-      "eci_ci_high": 168.59,
+      "eci": 166.01,
+      "eci_ci_low": 163.55,
+      "eci_ci_high": 168.85,
       "date": "2026-09-28",
       "organization": "Anthropic",
       "model_id": "anthropic/claude-sonnet-5-5"
@@ -61,9 +61,9 @@
     {
       "model": "Claude Opus 5",
       "display_name": "Claude Opus 5",
-      "eci": 164.11,
-      "eci_ci_low": 161.76,
-      "eci_ci_high": 166.76,
+      "eci": 164.4,
+      "eci_ci_low": 162.04,
+      "eci_ci_high": 167.08,
       "date": "2026-07-24",
       "organization": "Anthropic",
       "model_id": "anthropic/claude-opus-5"
@@ -71,9 +71,9 @@
     {
       "model": "Claude Fable 5",
       "display_name": "Claude Fable 5",
-      "eci": 163.68,
-      "eci_ci_low": 161.44,
-      "eci_ci_high": 166.21,
+      "eci": 164.02,
+      "eci_ci_low": 161.74,
+      "eci_ci_high": 166.6,
       "date": "2026-06-09",
       "organization": "Anthropic",
       "model_id": "anthropic/claude-fable-5"
@@ -81,9 +81,9 @@
     {
       "model": "GPT-6 Sol",
       "display_name": "GPT-6 Sol",
-      "eci": 163.32,
-      "eci_ci_low": 161.15,
-      "eci_ci_high": 165.83,
+      "eci": 163.55,
+      "eci_ci_low": 161.26,
+      "eci_ci_high": 166.15,
       "date": "2026-09-22",
       "organization": "OpenAI",
       "model_id": "openai/gpt-6-sol"
@@ -91,9 +91,9 @@
     {
       "model": "GPT-5.6 Sol",
       "display_name": "GPT-5.6 Sol",
-      "eci": 162.77,
-      "eci_ci_low": 160.62,
-      "eci_ci_high": 165.15,
+      "eci": 163.03,
+      "eci_ci_low": 160.8,
+      "eci_ci_high": 165.58,
       "date": "2026-07-09",
       "organization": "OpenAI",
       "model_id": "openai/gpt-5.6-sol"
@@ -101,9 +101,9 @@
     {
       "model": "GPT-5.5 Pro",
       "display_name": "GPT-5.5 Pro",
-      "eci": 162.59,
-      "eci_ci_low": 160,
-      "eci_ci_high": 165.41,
+      "eci": 162.83,
+      "eci_ci_low": 160.3,
+      "eci_ci_high": 165.78,
       "date": "2026-04-23",
       "organization": "OpenAI",
       "model_id": "openai/gpt-5.5-pro"
@@ -111,9 +111,9 @@
     {
       "model": "GPT-5.6 Terra",
       "display_name": "GPT-5.6 Terra",
-      "eci": 160.64,
-      "eci_ci_low": 158.53,
-      "eci_ci_high": 162.97,
+      "eci": 160.8,
+      "eci_ci_low": 158.74,
+      "eci_ci_high": 163.21,
       "date": "2026-07-09",
       "organization": "OpenAI",
       "model_id": "openai/gpt-5.6-terra"
@@ -121,9 +121,9 @@
     {
       "model": "GPT-5.4 Pro",
       "display_name": "GPT-5.4 Pro",
-      "eci": 160.15,
-      "eci_ci_low": 157.85,
-      "eci_ci_high": 162.64,
+      "eci": 160.32,
+      "eci_ci_low": 158.03,
+      "eci_ci_high": 162.96,
       "date": "2026-03-05",
       "organization": "OpenAI",
       "model_id": "openai/gpt-5.4-pro-2026-03-05"
@@ -131,9 +131,9 @@
     {
       "model": "Claude Haiku 5.5",
       "display_name": "Claude Haiku 5.5",
-      "eci": 160.1,
-      "eci_ci_low": 158.03,
-      "eci_ci_high": 162.38,
+      "eci": 160.25,
+      "eci_ci_low": 158.23,
+      "eci_ci_high": 162.55,
       "date": "2026-10-07",
       "organization": "Anthropic",
       "model_id": "anthropic/claude-haiku-5-5"
@@ -141,9 +141,9 @@
     {
       "model": "GPT-5.5",
       "display_name": "GPT-5.5",
-      "eci": 159.94,
-      "eci_ci_low": 158.04,
-      "eci_ci_high": 162.13,
+      "eci": 160.13,
+      "eci_ci_low": 158.14,
+      "eci_ci_high": 162.32,
       "date": "2026-04-23",
       "organization": "OpenAI",
       "model_id": "openai/gpt-5.5"
@@ -151,9 +151,9 @@
     {
       "model": "Claude Opus 4.8",
       "display_name": "Claude Opus 4.8",
-      "eci": 159.64,
-      "eci_ci_low": 157.74,
-      "eci_ci_high": 161.69,
+      "eci": 159.81,
+      "eci_ci_low": 157.8,
+      "eci_ci_high": 162.06,
       "date": "2026-05-28",
       "organization": "Anthropic",
       "model_id": "anthropic/claude-opus-4-8"
@@ -161,9 +161,9 @@
     {
       "model": "Gemini 3.8 Flash",
       "display_name": "Gemini 3.8 Flash",
-      "eci": 158.55,
-      "eci_ci_low": 156.68,
-      "eci_ci_high": 160.53,
+      "eci": 158.95,
+      "eci_ci_low": 157.08,
+      "eci_ci_high": 161.17,
       "date": "2026-09-02",
       "organization": "Google DeepMind",
       "model_id": "google-deepmind/gemini-3.8-flash"
@@ -171,9 +171,9 @@
     {
       "model": "Kimi K3",
       "display_name": "Kimi K3",
-      "eci": 158.38,
-      "eci_ci_low": 156.59,
-      "eci_ci_high": 160.4,
+      "eci": 158.48,
+      "eci_ci_low": 156.62,
+      "eci_ci_high": 160.51,
       "date": "2026-07-16",
       "organization": "Moonshot",
       "model_id": "moonshot/kimi-k3"
@@ -181,9 +181,9 @@
     {
       "model": "Gemini 3.7 Flash",
       "display_name": "Gemini 3.7 Flash",
-      "eci": 158.11,
-      "eci_ci_low": 156.24,
-      "eci_ci_high": 160.22,
+      "eci": 158.27,
+      "eci_ci_low": 156.34,
+      "eci_ci_high": 160.43,
       "date": "2026-08-13",
       "organization": "Google DeepMind",
       "model_id": "google/gemini-3.7-flash"
@@ -191,9 +191,9 @@
     {
       "model": "GPT-5.4",
       "display_name": "GPT-5.4",
-      "eci": 157.71,
-      "eci_ci_low": 155.96,
-      "eci_ci_high": 159.63,
+      "eci": 157.82,
+      "eci_ci_low": 155.99,
+      "eci_ci_high": 159.8,
       "date": "2026-03-05",
       "organization": "OpenAI",
       "model_id": "openai/gpt-5.4-2026-03-05"
@@ -201,9 +201,9 @@
     {
       "model": "Grok 4.6",
       "display_name": "Grok 4.6",
-      "eci": 157.68,
-      "eci_ci_low": 155.79,
-      "eci_ci_high": 159.73,
+      "eci": 157.81,
+      "eci_ci_low": 156,
+      "eci_ci_high": 159.85,
       "date": "2026-08-12",
       "organization": "xAI",
       "model_id": "xai/grok-4.6"
@@ -211,9 +211,9 @@
     {
       "model": "Claude Opus 4.7",
       "display_name": "Claude Opus 4.7",
-      "eci": 157.28,
-      "eci_ci_low": 155.49,
-      "eci_ci_high": 159.2,
+      "eci": 157.37,
+      "eci_ci_low": 155.57,
+      "eci_ci_high": 159.37,
       "date": "2026-04-16",
       "organization": "Anthropic",
       "model_id": "anthropic/claude-opus-4-7"
@@ -221,9 +221,9 @@
     {
       "model": "GPT-5.2 Pro",
       "display_name": "GPT-5.2 Pro",
-      "eci": 157.27,
-      "eci_ci_low": 155.1,
-      "eci_ci_high": 159.6,
+      "eci": 157.36,
+      "eci_ci_low": 155.17,
+      "eci_ci_high": 159.72,
       "date": "2025-12-11",
       "organization": "OpenAI",
       "model_id": "openai/gpt-5.2-pro-2025-12-11"
@@ -231,9 +231,9 @@
     {
       "model": "GLM-5.3",
       "display_name": "GLM-5.3",
-      "eci": 156.97,
-      "eci_ci_low": 155.08,
-      "eci_ci_high": 159.06,
+      "eci": 157.06,
+      "eci_ci_low": 155.14,
+      "eci_ci_high": 159.18,
       "date": "2026-08-14",
       "organization": "Z.ai (Zhipu AI)",
       "model_id": "z.ai-zhipu-ai/glm-5.3"
@@ -241,9 +241,9 @@
     {
       "model": "DeepSeek V4.1 Flash",
       "display_name": "DeepSeek V4.1 Flash",
-      "eci": 156.82,
-      "eci_ci_low": 155.03,
-      "eci_ci_high": 158.77,
+      "eci": 156.9,
+      "eci_ci_low": 155.09,
+      "eci_ci_high": 158.94,
       "date": "2026-09-09",
       "organization": "DeepSeek",
       "model_id": "deepseek/deepseek-v4.1-flash"
@@ -251,9 +251,9 @@
     {
       "model": "GPT-5.6 Luna",
       "display_name": "GPT-5.6 Luna",
-      "eci": 156.77,
-      "eci_ci_low": 155.03,
-      "eci_ci_high": 158.68,
+      "eci": 156.85,
+      "eci_ci_low": 155.07,
+      "eci_ci_high": 158.84,
       "date": "2026-07-09",
       "organization": "OpenAI",
       "model_id": "openai/gpt-5.6-luna"
@@ -261,9 +261,9 @@
     {
       "model": "Claude Sonnet 5",
       "display_name": "Claude Sonnet 5",
-      "eci": 156.74,
-      "eci_ci_low": 154.84,
-      "eci_ci_high": 158.77,
+      "eci": 156.82,
+      "eci_ci_low": 154.91,
+      "eci_ci_high": 158.91,
       "date": "2026-06-30",
       "organization": "Anthropic",
       "model_id": "anthropic/claude-sonnet-5"
@@ -271,9 +271,9 @@
     {
       "model": "GPT-6 Luna",
       "display_name": "GPT-6 Luna",
-      "eci": 156.65,
-      "eci_ci_low": 154.84,
-      "eci_ci_high": 158.57,
+      "eci": 156.74,
+      "eci_ci_low": 154.92,
+      "eci_ci_high": 158.75,
       "date": "2026-09-22",
       "organization": "OpenAI",
       "model_id": "openai/gpt-6-luna"
@@ -281,39 +281,39 @@
     {
       "model": "Grok 4.7",
       "display_name": "Grok 4.7",
-      "eci": 156.51,
-      "eci_ci_low": 154.71,
-      "eci_ci_high": 158.48,
+      "eci": 156.57,
+      "eci_ci_low": 154.76,
+      "eci_ci_high": 158.54,
       "date": "2026-09-21",
       "organization": "xAI",
       "model_id": "xai/grok-4.7"
     },
     {
-      "model": "Claude Opus 4.6",
-      "display_name": "Claude Opus 4.6",
-      "eci": 156.13,
-      "eci_ci_low": 154.49,
-      "eci_ci_high": 157.97,
-      "date": "2026-02-05",
-      "organization": "Anthropic",
-      "model_id": "anthropic/claude-opus-4-6"
-    },
-    {
       "model": "Gemini 3.1 Pro",
       "display_name": "Gemini 3.1 Pro",
-      "eci": 156.02,
-      "eci_ci_low": 154.37,
-      "eci_ci_high": 157.83,
+      "eci": 156.25,
+      "eci_ci_low": 154.61,
+      "eci_ci_high": 158.06,
       "date": "2026-02-19",
       "organization": "Google DeepMind",
       "model_id": "google-deepmind/gemini-3.1-pro-preview"
     },
     {
+      "model": "Claude Opus 4.6",
+      "display_name": "Claude Opus 4.6",
+      "eci": 156.21,
+      "eci_ci_low": 154.55,
+      "eci_ci_high": 158.06,
+      "date": "2026-02-05",
+      "organization": "Anthropic",
+      "model_id": "anthropic/claude-opus-4-6"
+    },
+    {
       "model": "Qwen3.8 Max (0902)",
       "display_name": "Qwen3.8 Max (0902)",
-      "eci": 155.9,
-      "eci_ci_low": 153.98,
-      "eci_ci_high": 157.89,
+      "eci": 156.04,
+      "eci_ci_low": 154.06,
+      "eci_ci_high": 158.08,
       "date": "2026-09-01",
       "organization": "Alibaba",
       "model_id": "alibaba/qwen3.8-max-0902"
@@ -321,9 +321,9 @@
     {
       "model": "DeepSeek V4 Pro 0813",
       "display_name": "DeepSeek V4 Pro 0813",
-      "eci": 155.84,
-      "eci_ci_low": 154.08,
-      "eci_ci_high": 157.71,
+      "eci": 155.89,
+      "eci_ci_low": 154.14,
+      "eci_ci_high": 157.86,
       "date": "2026-08-13",
       "organization": "DeepSeek",
       "model_id": "deepseek/deepseek-v4-pro"
@@ -331,9 +331,9 @@
     {
       "model": "Gemini 3.5 Flash",
       "display_name": "Gemini 3.5 Flash",
-      "eci": 155.29,
-      "eci_ci_low": 153.53,
-      "eci_ci_high": 157.15,
+      "eci": 155.38,
+      "eci_ci_low": 153.57,
+      "eci_ci_high": 157.33,
       "date": "2026-05-19",
       "organization": "Google DeepMind",
       "model_id": "google-deepmind/gemini-3.5-flash"
@@ -341,9 +341,9 @@
     {
       "model": "Gemini 3.6 Flash",
       "display_name": "Gemini 3.6 Flash",
-      "eci": 155.09,
+      "eci": 155.12,
       "eci_ci_low": 153.38,
-      "eci_ci_high": 156.94,
+      "eci_ci_high": 157.05,
       "date": "2026-07-21",
       "organization": "Google DeepMind",
       "model_id": "google/gemini-3.6-flash"
@@ -351,9 +351,9 @@
     {
       "model": "Grok 4.5",
       "display_name": "Grok 4.5",
-      "eci": 154.86,
-      "eci_ci_low": 153.18,
-      "eci_ci_high": 156.65,
+      "eci": 154.89,
+      "eci_ci_low": 153.17,
+      "eci_ci_high": 156.74,
       "date": "2026-07-08",
       "organization": "xAI",
       "model_id": "xai/grok-4.5"
@@ -361,8 +361,8 @@
     {
       "model": "GPT-5.2",
       "display_name": "GPT-5.2",
-      "eci": 154.48,
-      "eci_ci_low": 152.93,
+      "eci": 154.52,
+      "eci_ci_low": 152.97,
       "eci_ci_high": 156.16,
       "date": "2025-12-11",
       "organization": "OpenAI",
@@ -371,9 +371,9 @@
     {
       "model": "Qwen3.7-Max",
       "display_name": "Qwen3.7-Max",
-      "eci": 154.39,
-      "eci_ci_low": 152.55,
-      "eci_ci_high": 156.33,
+      "eci": 154.47,
+      "eci_ci_low": 152.63,
+      "eci_ci_high": 156.54,
       "date": "2026-05-19",
       "organization": "Alibaba",
       "model_id": "alibaba/qwen3.7-max"
@@ -381,9 +381,9 @@
     {
       "model": "DeepSeek V4 Flash 0731",
       "display_name": "DeepSeek V4 Flash 0731",
-      "eci": 154.32,
-      "eci_ci_low": 152.56,
-      "eci_ci_high": 156.22,
+      "eci": 154.34,
+      "eci_ci_low": 152.54,
+      "eci_ci_high": 156.26,
       "date": "2026-07-31",
       "organization": "DeepSeek",
       "model_id": "deepseek/deepseek-v4-flash"
@@ -391,9 +391,9 @@
     {
       "model": "GLM-5.3-Flash",
       "display_name": "GLM-5.3-Flash",
-      "eci": 153.64,
-      "eci_ci_low": 151.97,
-      "eci_ci_high": 155.4,
+      "eci": 153.66,
+      "eci_ci_low": 152,
+      "eci_ci_high": 155.45,
       "date": "2026-08-20",
       "organization": "Z.ai (Zhipu AI)",
       "model_id": "z.ai-zhipu-ai/glm-5.3-flash"
@@ -403,7 +403,7 @@
       "display_name": "GLM-5.2",
       "eci": 153.1,
       "eci_ci_low": 151.49,
-      "eci_ci_high": 154.88,
+      "eci_ci_high": 154.82,
       "date": "2026-06-16",
       "organization": "Z.ai (Zhipu AI)",
       "model_id": "z.ai-zhipu-ai/glm-5.2"
@@ -411,9 +411,9 @@
     {
       "model": "Muse Spark",
       "display_name": "Muse Spark",
-      "eci": 153.1,
-      "eci_ci_low": 151.07,
-      "eci_ci_high": 155.24,
+      "eci": 153.06,
+      "eci_ci_low": 150.94,
+      "eci_ci_high": 155.33,
       "date": "2026-04-08",
       "organization": "Meta AI",
       "model_id": "meta-ai/muse-spark"
@@ -422,7 +422,7 @@
       "model": "Gemini 3 Pro",
       "display_name": "Gemini 3 Pro",
       "eci": 152.98,
-      "eci_ci_low": 151.42,
+      "eci_ci_low": 151.38,
       "eci_ci_high": 154.62,
       "date": "2025-11-18",
       "organization": "Google DeepMind",
@@ -431,9 +431,9 @@
     {
       "model": "Claude Sonnet 4.6",
       "display_name": "Claude Sonnet 4.6",
-      "eci": 152.77,
-      "eci_ci_low": 151.16,
-      "eci_ci_high": 154.45,
+      "eci": 152.72,
+      "eci_ci_low": 151.13,
+      "eci_ci_high": 154.38,
       "date": "2026-02-17",
       "organization": "Anthropic",
       "model_id": "anthropic/claude-sonnet-4-6"
@@ -441,9 +441,9 @@
     {
       "model": "Grok 4.20",
       "display_name": "Grok 4.20",
-      "eci": 152.2,
-      "eci_ci_low": 150.58,
-      "eci_ci_high": 153.88,
+      "eci": 152.17,
+      "eci_ci_low": 150.5,
+      "eci_ci_high": 153.89,
       "date": "2026-02-17",
       "organization": "xAI",
       "model_id": "xai/grok-4-20"
@@ -451,9 +451,9 @@
     {
       "model": "Kimi K2.6",
       "display_name": "Kimi K2.6",
-      "eci": 151.85,
-      "eci_ci_low": 150.19,
-      "eci_ci_high": 153.59,
+      "eci": 151.91,
+      "eci_ci_low": 150.2,
+      "eci_ci_high": 153.7,
       "date": "2026-04-20",
       "organization": "Moonshot",
       "model_id": "moonshot/kimi-k2.6"
@@ -461,9 +461,9 @@
     {
       "model": "Claude Opus 4.5",
       "display_name": "Claude Opus 4.5",
-      "eci": 151.68,
-      "eci_ci_low": 150.18,
-      "eci_ci_high": 153.24,
+      "eci": 151.67,
+      "eci_ci_low": 150.14,
+      "eci_ci_high": 153.31,
       "date": "2025-11-24",
       "organization": "Anthropic",
       "model_id": "anthropic/claude-opus-4-5-20251101"
@@ -471,9 +471,9 @@
     {
       "model": "GPT-5 Pro",
       "display_name": "GPT-5 Pro",
-      "eci": 151.38,
-      "eci_ci_low": 149.52,
-      "eci_ci_high": 153.34,
+      "eci": 151.34,
+      "eci_ci_low": 149.4,
+      "eci_ci_high": 153.43,
       "date": "2025-10-07",
       "organization": "OpenAI",
       "model_id": "openai/gpt-5-pro-2025-10-06"
@@ -481,9 +481,9 @@
     {
       "model": "Kimi K2.7 Code",
       "display_name": "Kimi K2.7 Code",
-      "eci": 151.18,
+      "eci": 151.2,
       "eci_ci_low": 149.26,
-      "eci_ci_high": 153.21,
+      "eci_ci_high": 153.24,
       "date": "2026-06-12",
       "organization": "Moonshot",
       "model_id": "moonshot/kimi-k2.7-code"
@@ -491,39 +491,39 @@
     {
       "model": "GPT-5.1",
       "display_name": "GPT-5.1",
-      "eci": 150.93,
-      "eci_ci_low": 149.44,
-      "eci_ci_high": 152.48,
+      "eci": 150.88,
+      "eci_ci_low": 149.4,
+      "eci_ci_high": 152.43,
       "date": "2025-11-13",
       "organization": "OpenAI",
       "model_id": "openai/gpt-5.1-2025-11-13"
     },
     {
+      "model": "GLM-5.1",
+      "display_name": "GLM-5.1",
+      "eci": 150.7,
+      "eci_ci_low": 148.79,
+      "eci_ci_high": 152.68,
+      "date": "2026-04-07",
+      "organization": "Z.ai (Zhipu AI)",
+      "model_id": "z.ai-zhipu-ai/glm-5.1"
+    },
+    {
       "model": "Inkling-Small",
       "display_name": "Inkling-Small",
-      "eci": 150.73,
-      "eci_ci_low": 149.15,
+      "eci": 150.68,
+      "eci_ci_low": 149.05,
       "eci_ci_high": 152.38,
       "date": "2026-07-15",
       "organization": "Thinking Machines",
       "model_id": "thinking-machines/inkling-small"
     },
     {
-      "model": "GLM-5.1",
-      "display_name": "GLM-5.1",
-      "eci": 150.67,
-      "eci_ci_low": 148.76,
-      "eci_ci_high": 152.63,
-      "date": "2026-04-07",
-      "organization": "Z.ai (Zhipu AI)",
-      "model_id": "z.ai-zhipu-ai/glm-5.1"
-    },
-    {
       "model": "DeepSeek-V4-Pro",
       "display_name": "DeepSeek-V4-Pro",
-      "eci": 150.2,
-      "eci_ci_low": 148.48,
-      "eci_ci_high": 151.91,
+      "eci": 150.22,
+      "eci_ci_low": 148.55,
+      "eci_ci_high": 151.96,
       "date": "2026-04-24",
       "organization": "DeepSeek",
       "model_id": "deepseek/deepseek-v4-pro"
@@ -541,9 +541,9 @@
     {
       "model": "GPT-5.4 Mini",
       "display_name": "GPT-5.4 Mini",
-      "eci": 149.45,
-      "eci_ci_low": 147.87,
-      "eci_ci_high": 151.07,
+      "eci": 149.42,
+      "eci_ci_low": 147.73,
+      "eci_ci_high": 151.13,
       "date": "2026-03-17",
       "organization": "OpenAI",
       "model_id": "openai/gpt-5.4-mini-2026-03-17"
@@ -551,9 +551,9 @@
     {
       "model": "MiniMax-M3",
       "display_name": "MiniMax-M3",
-      "eci": 148.82,
-      "eci_ci_low": 146.84,
-      "eci_ci_high": 150.81,
+      "eci": 148.87,
+      "eci_ci_low": 146.82,
+      "eci_ci_high": 150.93,
       "date": "2026-06-01",
       "organization": "MiniMax",
       "model_id": "minimax/minimax-m3"
@@ -561,9 +561,9 @@
     {
       "model": "Kimi K2.5",
       "display_name": "Kimi K2.5",
-      "eci": 148.8,
-      "eci_ci_low": 147.36,
-      "eci_ci_high": 150.3,
+      "eci": 148.77,
+      "eci_ci_low": 147.32,
+      "eci_ci_high": 150.27,
       "date": "2026-01-27",
       "organization": "Moonshot",
       "model_id": "moonshot/kimi-k2.5"
@@ -571,9 +571,9 @@
     {
       "model": "Inkling",
       "display_name": "Inkling",
-      "eci": 148.46,
-      "eci_ci_low": 147,
-      "eci_ci_high": 149.96,
+      "eci": 148.41,
+      "eci_ci_low": 146.87,
+      "eci_ci_high": 149.93,
       "date": "2026-07-15",
       "organization": "Thinking Machines",
       "model_id": "thinking-machines/inkling"
@@ -581,9 +581,9 @@
     {
       "model": "Qwen3.7-Plus",
       "display_name": "Qwen3.7-Plus",
-      "eci": 148.01,
-      "eci_ci_low": 146.01,
-      "eci_ci_high": 150.01,
+      "eci": 148.04,
+      "eci_ci_low": 146.12,
+      "eci_ci_high": 150.05,
       "date": "2026-06-02",
       "organization": "Alibaba",
       "model_id": "alibaba/qwen3.7-plus"
@@ -591,9 +591,9 @@
     {
       "model": "Qwen3.5 397B-A17B",
       "display_name": "Qwen3.5 397B-A17B",
-      "eci": 147.89,
-      "eci_ci_low": 145.89,
-      "eci_ci_high": 149.96,
+      "eci": 147.9,
+      "eci_ci_low": 145.86,
+      "eci_ci_high": 150.02,
       "date": "2026-02-13",
       "organization": "Alibaba",
       "model_id": "alibaba/qwen3.5-397b-a17b"
@@ -601,9 +601,9 @@
     {
       "model": "Claude Sonnet 4.5",
       "display_name": "Claude Sonnet 4.5",
-      "eci": 147.53,
-      "eci_ci_low": 146.13,
-      "eci_ci_high": 148.92,
+      "eci": 147.5,
+      "eci_ci_low": 146.12,
+      "eci_ci_high": 148.93,
       "date": "2025-09-29",
       "organization": "Anthropic",
       "model_id": "anthropic/claude-sonnet-4-5-20250929"
@@ -611,9 +611,9 @@
     {
       "model": "o3-pro",
       "display_name": "o3-pro",
-      "eci": 147.42,
-      "eci_ci_low": 145.61,
-      "eci_ci_high": 149.31,
+      "eci": 147.38,
+      "eci_ci_low": 145.51,
+      "eci_ci_high": 149.29,
       "date": "2025-06-10",
       "organization": "OpenAI",
       "model_id": "openai/o3-pro-2025-06-10"
@@ -621,9 +621,9 @@
     {
       "model": "Nemotron 3 Ultra",
       "display_name": "Nemotron 3 Ultra",
-      "eci": 147.32,
-      "eci_ci_low": 145.36,
-      "eci_ci_high": 149.35,
+      "eci": 147.31,
+      "eci_ci_low": 145.42,
+      "eci_ci_high": 149.26,
       "date": "2026-06-04",
       "organization": "Nvidia",
       "model_id": "nvidia/nemotron-3-ultra"
@@ -631,69 +631,69 @@
     {
       "model": "o3",
       "display_name": "o3",
-      "eci": 147.04,
-      "eci_ci_low": 145.63,
-      "eci_ci_high": 148.48,
+      "eci": 147.01,
+      "eci_ci_low": 145.53,
+      "eci_ci_high": 148.46,
       "date": "2025-04-16",
       "organization": "OpenAI",
       "model_id": "openai/o3-2025-04-16"
     },
     {
-      "model": "Grok 4",
-      "display_name": "Grok 4",
-      "eci": 146.93,
-      "eci_ci_low": 145.49,
-      "eci_ci_high": 148.34,
-      "date": "2025-07-09",
-      "organization": "xAI",
-      "model_id": "xai/grok-4"
-    },
-    {
-      "model": "Qwen3.6 27B",
-      "display_name": "Qwen3.6 27B",
-      "eci": 146.85,
-      "eci_ci_low": 144.85,
-      "eci_ci_high": 148.9,
-      "date": "2026-04-22",
-      "organization": "Alibaba",
-      "model_id": "alibaba/qwen3.6-27b"
-    },
-    {
       "model": "DeepSeek-V4-Flash",
       "display_name": "DeepSeek-V4-Flash",
-      "eci": 146.79,
-      "eci_ci_low": 143.36,
-      "eci_ci_high": 150.18,
+      "eci": 146.89,
+      "eci_ci_low": 143.52,
+      "eci_ci_high": 150.12,
       "date": "2026-04-24",
       "organization": "DeepSeek",
       "model_id": "deepseek/deepseek-v4-flash"
     },
     {
-      "model": "GPT-5.4 Nano",
-      "display_name": "GPT-5.4 Nano",
-      "eci": 146.54,
-      "eci_ci_low": 144.93,
-      "eci_ci_high": 148.21,
-      "date": "2026-03-17",
-      "organization": "OpenAI",
-      "model_id": "openai/gpt-5.4-nano-2026-03-17"
+      "model": "Qwen3.6 27B",
+      "display_name": "Qwen3.6 27B",
+      "eci": 146.89,
+      "eci_ci_low": 144.88,
+      "eci_ci_high": 149,
+      "date": "2026-04-22",
+      "organization": "Alibaba",
+      "model_id": "alibaba/qwen3.6-27b"
+    },
+    {
+      "model": "Grok 4",
+      "display_name": "Grok 4",
+      "eci": 146.88,
+      "eci_ci_low": 145.43,
+      "eci_ci_high": 148.32,
+      "date": "2025-07-09",
+      "organization": "xAI",
+      "model_id": "xai/grok-4"
     },
     {
       "model": "GLM-5",
       "display_name": "GLM-5",
-      "eci": 146.48,
-      "eci_ci_low": 144.91,
-      "eci_ci_high": 148.08,
+      "eci": 146.5,
+      "eci_ci_low": 145.04,
+      "eci_ci_high": 148,
       "date": "2026-02-11",
       "organization": "Z.ai (Zhipu AI)",
       "model_id": "z.ai-zhipu-ai/glm-5"
     },
     {
+      "model": "GPT-5.4 Nano",
+      "display_name": "GPT-5.4 Nano",
+      "eci": 146.49,
+      "eci_ci_low": 144.84,
+      "eci_ci_high": 148.12,
+      "date": "2026-03-17",
+      "organization": "OpenAI",
+      "model_id": "openai/gpt-5.4-nano-2026-03-17"
+    },
+    {
       "model": "Gemma 4 31B IT",
       "display_name": "Gemma 4 31B IT",
-      "eci": 146.47,
-      "eci_ci_low": 144.74,
-      "eci_ci_high": 148.24,
+      "eci": 146.48,
+      "eci_ci_low": 144.71,
+      "eci_ci_high": 148.26,
       "date": "2026-04-02",
       "organization": "Google DeepMind",
       "model_id": "google-deepmind/gemma-4-31b-it"
@@ -701,9 +701,9 @@
     {
       "model": "DeepSeek-V3.2",
       "display_name": "DeepSeek-V3.2",
-      "eci": 146.25,
-      "eci_ci_low": 144.77,
-      "eci_ci_high": 147.74,
+      "eci": 146.23,
+      "eci_ci_low": 144.75,
+      "eci_ci_high": 147.7,
       "date": "2025-12-01",
       "organization": "DeepSeek",
       "model_id": "deepseek/deepseek-deepseek-v3.2"
@@ -711,9 +711,9 @@
     {
       "model": "GPT-5 mini",
       "display_name": "GPT-5 mini",
-      "eci": 146.14,
-      "eci_ci_low": 144.6,
-      "eci_ci_high": 147.69,
+      "eci": 146.1,
+      "eci_ci_low": 144.56,
+      "eci_ci_high": 147.65,
       "date": "2025-08-07",
       "organization": "OpenAI",
       "model_id": "openai/gpt-5-mini-2025-08-07"
@@ -721,9 +721,9 @@
     {
       "model": "Kimi K2 Thinking",
       "display_name": "Kimi K2 Thinking",
-      "eci": 145.52,
-      "eci_ci_low": 143.68,
-      "eci_ci_high": 147.31,
+      "eci": 145.54,
+      "eci_ci_low": 143.86,
+      "eci_ci_high": 147.23,
       "date": "2025-11-06",
       "organization": "Moonshot",
       "model_id": "moonshot/kimi-k2-thinking"
@@ -731,9 +731,9 @@
     {
       "model": "Gemini 3.5 Flash-Lite",
       "display_name": "Gemini 3.5 Flash-Lite",
-      "eci": 145.48,
-      "eci_ci_low": 143.9,
-      "eci_ci_high": 147.06,
+      "eci": 145.43,
+      "eci_ci_low": 143.84,
+      "eci_ci_high": 146.95,
       "date": "2026-07-21",
       "organization": "Google DeepMind",
       "model_id": "google/gemini-3.5-flash-lite"
@@ -741,9 +741,9 @@
     {
       "model": "o4-mini",
       "display_name": "o4-mini",
-      "eci": 145.3,
-      "eci_ci_low": 143.89,
-      "eci_ci_high": 146.72,
+      "eci": 145.29,
+      "eci_ci_low": 143.82,
+      "eci_ci_high": 146.75,
       "date": "2025-04-16",
       "organization": "OpenAI",
       "model_id": "openai/o4-mini-2025-04-16"
@@ -751,9 +751,9 @@
     {
       "model": "Gemini 3.1 Flash-Lite",
       "display_name": "Gemini 3.1 Flash-Lite",
-      "eci": 144.65,
-      "eci_ci_low": 142.69,
-      "eci_ci_high": 146.57,
+      "eci": 144.64,
+      "eci_ci_low": 142.65,
+      "eci_ci_high": 146.66,
       "date": "2026-03-03",
       "organization": "Google",
       "model_id": "google/gemini-3.1-flash-lite"
@@ -761,9 +761,9 @@
     {
       "model": "Claude Opus 4.1",
       "display_name": "Claude Opus 4.1",
-      "eci": 144.64,
-      "eci_ci_low": 143,
-      "eci_ci_high": 146.3,
+      "eci": 144.63,
+      "eci_ci_low": 142.96,
+      "eci_ci_high": 146.33,
       "date": "2025-08-05",
       "organization": "Anthropic",
       "model_id": "anthropic/claude-opus-4-1-20250805"
@@ -771,9 +771,9 @@
     {
       "model": "Grok 4 Fast",
       "display_name": "Grok 4 Fast",
-      "eci": 144.28,
-      "eci_ci_low": 142.17,
-      "eci_ci_high": 146.4,
+      "eci": 144.22,
+      "eci_ci_low": 142.18,
+      "eci_ci_high": 146.24,
       "date": "2025-09-19",
       "organization": "xAI",
       "model_id": "xai/grok-4-fast"
@@ -781,9 +781,9 @@
     {
       "model": "Qwen3.5-35B-A3B",
       "display_name": "Qwen3.5-35B-A3B",
-      "eci": 144.06,
-      "eci_ci_low": 141.58,
-      "eci_ci_high": 146.69,
+      "eci": 144.13,
+      "eci_ci_low": 141.57,
+      "eci_ci_high": 146.72,
       "date": "2026-02-24",
       "organization": "Alibaba",
       "model_id": "alibaba/qwen3.5-35b-a3b"
@@ -791,9 +791,9 @@
     {
       "model": "GLM-4.7",
       "display_name": "GLM-4.7",
-      "eci": 143.42,
-      "eci_ci_low": 141.51,
-      "eci_ci_high": 145.31,
+      "eci": 143.44,
+      "eci_ci_low": 141.57,
+      "eci_ci_high": 145.34,
       "date": "2025-12-22",
       "organization": "Z.ai (Zhipu AI)",
       "model_id": "z.ai-zhipu-ai/glm-4.7"
@@ -801,9 +801,9 @@
     {
       "model": "Claude Opus 4",
       "display_name": "Claude Opus 4",
-      "eci": 142.78,
-      "eci_ci_low": 141.19,
-      "eci_ci_high": 144.33,
+      "eci": 142.8,
+      "eci_ci_low": 141.26,
+      "eci_ci_high": 144.31,
       "date": "2025-05-22",
       "organization": "Anthropic",
       "model_id": "anthropic/claude-opus-4"
@@ -811,9 +811,9 @@
     {
       "model": "Qwen3-Max",
       "display_name": "Qwen3-Max",
-      "eci": 142.44,
-      "eci_ci_low": 140.51,
-      "eci_ci_high": 144.34,
+      "eci": 142.48,
+      "eci_ci_low": 140.47,
+      "eci_ci_high": 144.43,
       "date": "2025-09-24",
       "organization": "Alibaba",
       "model_id": "alibaba/qwen3-max-2025-09-23"
@@ -821,9 +821,9 @@
     {
       "model": "Claude Haiku 4.5",
       "display_name": "Claude Haiku 4.5",
-      "eci": 142.09,
-      "eci_ci_low": 140.43,
-      "eci_ci_high": 143.68,
+      "eci": 142.07,
+      "eci_ci_low": 140.38,
+      "eci_ci_high": 143.7,
       "date": "2025-10-15",
       "organization": "Anthropic",
       "model_id": "anthropic/claude-haiku-4.5"
@@ -831,9 +831,9 @@
     {
       "model": "Claude Sonnet 4",
       "display_name": "Claude Sonnet 4",
-      "eci": 141.86,
-      "eci_ci_low": 140.41,
-      "eci_ci_high": 143.31,
+      "eci": 141.87,
+      "eci_ci_low": 140.36,
+      "eci_ci_high": 143.29,
       "date": "2025-05-22",
       "organization": "Anthropic",
       "model_id": "anthropic/claude-sonnet-4"
@@ -841,9 +841,9 @@
     {
       "model": "o1",
       "display_name": "o1",
-      "eci": 141.24,
-      "eci_ci_low": 139.6,
-      "eci_ci_high": 142.84,
+      "eci": 141.27,
+      "eci_ci_low": 139.65,
+      "eci_ci_high": 142.86,
       "date": "2024-12-17",
       "organization": "OpenAI",
       "model_id": "openai/o1-2024-12-17"
@@ -851,9 +851,9 @@
     {
       "model": "o3-mini",
       "display_name": "o3-mini",
-      "eci": 140.81,
-      "eci_ci_low": 139.11,
-      "eci_ci_high": 142.39,
+      "eci": 140.83,
+      "eci_ci_low": 139.22,
+      "eci_ci_high": 142.37,
       "date": "2025-01-31",
       "organization": "OpenAI",
       "model_id": "openai/o3-mini-2025-01-31"
@@ -861,9 +861,9 @@
     {
       "model": "gpt-oss-120b",
       "display_name": "gpt-oss-120b",
-      "eci": 140.29,
-      "eci_ci_low": 138.33,
-      "eci_ci_high": 142.07,
+      "eci": 140.32,
+      "eci_ci_low": 138.51,
+      "eci_ci_high": 142.06,
       "date": "2025-08-05",
       "organization": "OpenAI",
       "model_id": "openai/gpt-oss-120b"
@@ -871,9 +871,9 @@
     {
       "model": "Mistral Medium 3.5",
       "display_name": "Mistral Medium 3.5",
-      "eci": 140.27,
-      "eci_ci_low": 137.37,
-      "eci_ci_high": 142.98,
+      "eci": 140.23,
+      "eci_ci_low": 137.3,
+      "eci_ci_high": 143.01,
       "date": "2026-04-28",
       "organization": "Mistral AI",
       "model_id": "mistral-ai/mistral-medium-2604"
@@ -881,9 +881,9 @@
     {
       "model": "Grok-3 mini",
       "display_name": "Grok-3 mini",
-      "eci": 140,
-      "eci_ci_low": 138.24,
-      "eci_ci_high": 141.72,
+      "eci": 140.12,
+      "eci_ci_low": 138.31,
+      "eci_ci_high": 141.88,
       "date": "2025-06-24",
       "organization": "xAI",
       "model_id": "xai/grok-3-mini"
@@ -891,9 +891,9 @@
     {
       "model": "Qwen3.5-9B",
       "display_name": "Qwen3.5-9B",
-      "eci": 139.63,
-      "eci_ci_low": 137.47,
-      "eci_ci_high": 141.7,
+      "eci": 139.66,
+      "eci_ci_low": 137.44,
+      "eci_ci_high": 141.77,
       "date": "2026-02-24",
       "organization": "Alibaba",
       "model_id": "alibaba/qwen3.5-9b"
@@ -901,9 +901,9 @@
     {
       "model": "GPT-5 nano",
       "display_name": "GPT-5 nano",
-      "eci": 139.32,
-      "eci_ci_low": 137.4,
-      "eci_ci_high": 141.11,
+      "eci": 139.41,
+      "eci_ci_low": 137.55,
+      "eci_ci_high": 141.17,
       "date": "2025-08-07",
       "organization": "OpenAI",
       "model_id": "openai/gpt-5-nano-2025-08-07"
@@ -911,9 +911,9 @@
     {
       "model": "DeepSeek-R1",
       "display_name": "DeepSeek-R1",
-      "eci": 138.63,
-      "eci_ci_low": 136.76,
-      "eci_ci_high": 140.37,
+      "eci": 138.72,
+      "eci_ci_low": 136.82,
+      "eci_ci_high": 140.52,
       "date": "2025-01-20",
       "organization": "DeepSeek",
       "model_id": "deepseek/deepseek-r1"
@@ -921,9 +921,9 @@
     {
       "model": "Qwen3-235B-A22B",
       "display_name": "Qwen3-235B-A22B",
-      "eci": 138.45,
-      "eci_ci_low": 136.15,
-      "eci_ci_high": 140.71,
+      "eci": 138.44,
+      "eci_ci_low": 136.18,
+      "eci_ci_high": 140.75,
       "date": "2025-04-28",
       "organization": "Alibaba",
       "model_id": "alibaba/qwen3-235b-a22b"
@@ -931,9 +931,9 @@
     {
       "model": "Grok 3",
       "display_name": "Grok 3",
-      "eci": 137.68,
-      "eci_ci_low": 135.84,
-      "eci_ci_high": 139.45,
+      "eci": 137.82,
+      "eci_ci_low": 136.01,
+      "eci_ci_high": 139.57,
       "date": "2025-04-09",
       "organization": "xAI",
       "model_id": "xai/grok-3"
@@ -941,9 +941,9 @@
     {
       "model": "Qwen3-32B",
       "display_name": "Qwen3-32B",
-      "eci": 137.02,
-      "eci_ci_low": 134.74,
-      "eci_ci_high": 139.2,
+      "eci": 137.08,
+      "eci_ci_low": 134.75,
+      "eci_ci_high": 139.31,
       "date": "2025-04-29",
       "organization": "Alibaba",
       "model_id": "alibaba/qwen3-32b"
@@ -951,9 +951,9 @@
     {
       "model": "QwQ-32B",
       "display_name": "QwQ-32B",
-      "eci": 136.64,
-      "eci_ci_low": 134.1,
-      "eci_ci_high": 139.18,
+      "eci": 136.68,
+      "eci_ci_low": 134.12,
+      "eci_ci_high": 139.17,
       "date": "2025-03-05",
       "organization": "Alibaba",
       "model_id": "alibaba/qwq-32b"
@@ -961,39 +961,39 @@
     {
       "model": "GPT-4.5",
       "display_name": "GPT-4.5",
-      "eci": 136.5,
-      "eci_ci_low": 134.46,
-      "eci_ci_high": 138.48,
+      "eci": 136.61,
+      "eci_ci_low": 134.52,
+      "eci_ci_high": 138.49,
       "date": "2025-02-27",
       "organization": "OpenAI",
       "model_id": "openai/gpt-4.5-preview-2025-02-27"
     },
     {
-      "model": "Qwen3-14B",
-      "display_name": "Qwen3-14B",
-      "eci": 136.28,
-      "eci_ci_low": 133.73,
-      "eci_ci_high": 138.66,
-      "date": "2025-04-29",
-      "organization": "Alibaba",
-      "model_id": "alibaba/qwen3-14b"
-    },
-    {
       "model": "GPT-4.1",
       "display_name": "GPT-4.1",
-      "eci": 136.21,
-      "eci_ci_low": 134.28,
-      "eci_ci_high": 137.98,
+      "eci": 136.32,
+      "eci_ci_low": 134.44,
+      "eci_ci_high": 138.02,
       "date": "2025-04-14",
       "organization": "OpenAI",
       "model_id": "openai/gpt-4.1"
     },
     {
+      "model": "Qwen3-14B",
+      "display_name": "Qwen3-14B",
+      "eci": 136.31,
+      "eci_ci_low": 133.72,
+      "eci_ci_high": 138.76,
+      "date": "2025-04-29",
+      "organization": "Alibaba",
+      "model_id": "alibaba/qwen3-14b"
+    },
+    {
       "model": "o1-mini",
       "display_name": "o1-mini",
-      "eci": 135.34,
-      "eci_ci_low": 133.23,
-      "eci_ci_high": 137.33,
+      "eci": 135.43,
+      "eci_ci_low": 133.31,
+      "eci_ci_high": 137.4,
       "date": "2024-09-12",
       "organization": "OpenAI",
       "model_id": "openai/o1-mini-2024-09-12"
@@ -1001,9 +1001,9 @@
     {
       "model": "gpt-oss-20b",
       "display_name": "gpt-oss-20b",
-      "eci": 135.13,
-      "eci_ci_low": 132.61,
-      "eci_ci_high": 137.47,
+      "eci": 135.15,
+      "eci_ci_low": 132.64,
+      "eci_ci_high": 137.52,
       "date": "2025-08-05",
       "organization": "OpenAI",
       "model_id": "openai/gpt-oss-20b"
@@ -1011,9 +1011,9 @@
     {
       "model": "GPT-4.1 mini",
       "display_name": "GPT-4.1 mini",
-      "eci": 134.46,
-      "eci_ci_low": 132.4,
-      "eci_ci_high": 136.39,
+      "eci": 134.58,
+      "eci_ci_low": 132.53,
+      "eci_ci_high": 136.45,
       "date": "2025-04-14",
       "organization": "OpenAI",
       "model_id": "openai/gpt-4.1-mini-2025-04-14"
@@ -1021,9 +1021,9 @@
     {
       "model": "Qwen3-30B-A3B",
       "display_name": "Qwen3-30B-A3B",
-      "eci": 134.45,
-      "eci_ci_low": 131.8,
-      "eci_ci_high": 136.98,
+      "eci": 134.46,
+      "eci_ci_low": 131.78,
+      "eci_ci_high": 136.97,
       "date": "2025-04-29",
       "organization": "Alibaba",
       "model_id": "alibaba/qwen3-30b-a3b"
@@ -1031,9 +1031,9 @@
     {
       "model": "o1-preview",
       "display_name": "o1-preview",
-      "eci": 133.56,
-      "eci_ci_low": 131.1,
-      "eci_ci_high": 135.83,
+      "eci": 133.53,
+      "eci_ci_low": 131.03,
+      "eci_ci_high": 135.85,
       "date": "2024-09-12",
       "organization": "OpenAI",
       "model_id": "openai/o1-preview-2024-09-12"
@@ -1041,39 +1041,39 @@
     {
       "model": "Mistral Medium 3",
       "display_name": "Mistral Medium 3",
-      "eci": 132.91,
-      "eci_ci_low": 130.36,
-      "eci_ci_high": 135.23,
+      "eci": 133,
+      "eci_ci_low": 130.43,
+      "eci_ci_high": 135.34,
       "date": "2025-05-07",
       "organization": "Mistral AI",
       "model_id": "mistral-ai/mistral-medium-2505"
     },
     {
-      "model": "Qwen3-8B",
-      "display_name": "Qwen3-8B",
-      "eci": 132.38,
-      "eci_ci_low": 129.49,
-      "eci_ci_high": 134.96,
-      "date": "2025-04-28",
-      "organization": "Alibaba",
-      "model_id": "alibaba/qwen3-8b"
-    },
-    {
       "model": "Llama 4 Maverick",
       "display_name": "Llama 4 Maverick",
-      "eci": 132.33,
-      "eci_ci_low": 130.07,
-      "eci_ci_high": 134.45,
+      "eci": 132.44,
+      "eci_ci_low": 130.08,
+      "eci_ci_high": 134.52,
       "date": "2025-04-06",
       "organization": "Meta AI",
       "model_id": "meta/llama-4-maverick"
     },
     {
+      "model": "Qwen3-8B",
+      "display_name": "Qwen3-8B",
+      "eci": 132.44,
+      "eci_ci_low": 129.54,
+      "eci_ci_high": 135.07,
+      "date": "2025-04-28",
+      "organization": "Alibaba",
+      "model_id": "alibaba/qwen3-8b"
+    },
+    {
       "model": "DeepSeek-V3",
       "display_name": "DeepSeek-V3",
-      "eci": 131.67,
-      "eci_ci_low": 129.16,
-      "eci_ci_high": 133.98,
+      "eci": 131.69,
+      "eci_ci_low": 129.17,
+      "eci_ci_high": 134.04,
       "date": "2024-12-26",
       "organization": "DeepSeek",
       "model_id": "deepseek/deepseek-v3"
@@ -1081,39 +1081,39 @@
     {
       "model": "Phi-4",
       "display_name": "Phi-4",
-      "eci": 129.36,
-      "eci_ci_low": 126.39,
-      "eci_ci_high": 132.04,
+      "eci": 129.4,
+      "eci_ci_low": 126.4,
+      "eci_ci_high": 132.2,
       "date": "2024-12-12",
       "organization": "Microsoft Research",
       "model_id": "microsoft-research/phi-4"
     },
     {
-      "model": "Llama 3.1-405B",
-      "display_name": "Llama 3.1-405B",
-      "eci": 127.97,
-      "eci_ci_low": 125.25,
-      "eci_ci_high": 130.46,
-      "date": "2024-07-23",
-      "organization": "Meta AI",
-      "model_id": "meta-ai/llama-3.1-405b"
-    },
-    {
       "model": "Llama 4 Scout",
       "display_name": "Llama 4 Scout",
-      "eci": 127.82,
-      "eci_ci_low": 125.01,
-      "eci_ci_high": 130.26,
+      "eci": 127.99,
+      "eci_ci_low": 125.17,
+      "eci_ci_high": 130.57,
       "date": "2025-04-05",
       "organization": "Meta AI",
       "model_id": "meta/llama-4-scout"
     },
     {
+      "model": "Llama 3.1-405B",
+      "display_name": "Llama 3.1-405B",
+      "eci": 127.92,
+      "eci_ci_low": 125.05,
+      "eci_ci_high": 130.54,
+      "date": "2024-07-23",
+      "organization": "Meta AI",
+      "model_id": "meta-ai/llama-3.1-405b"
+    },
+    {
       "model": "Gemma 3 27B",
       "display_name": "Gemma 3 27B",
-      "eci": 127.76,
-      "eci_ci_low": 124.8,
-      "eci_ci_high": 130.42,
+      "eci": 127.78,
+      "eci_ci_low": 124.84,
+      "eci_ci_high": 130.49,
       "date": "2025-03-12",
       "organization": "Google DeepMind",
       "model_id": "google-deepmind/gemma-3-27b-it"
@@ -1121,9 +1121,9 @@
     {
       "model": "Qwen2.5-72B",
       "display_name": "Qwen2.5-72B",
-      "eci": 127.33,
-      "eci_ci_low": 124.56,
-      "eci_ci_high": 129.92,
+      "eci": 127.32,
+      "eci_ci_low": 124.43,
+      "eci_ci_high": 129.83,
       "date": "2024-09-19",
       "organization": "Alibaba",
       "model_id": "alibaba/qwen2.5-72b"
@@ -1131,9 +1131,9 @@
     {
       "model": "GPT-4.1 nano",
       "display_name": "GPT-4.1 nano",
-      "eci": 127.07,
-      "eci_ci_low": 124.26,
-      "eci_ci_high": 129.71,
+      "eci": 127.32,
+      "eci_ci_low": 124.53,
+      "eci_ci_high": 129.87,
       "date": "2025-04-14",
       "organization": "OpenAI",
       "model_id": "openai/gpt-4.1-nano-2025-04-14"
@@ -1141,9 +1141,9 @@
     {
       "model": "Llama 3.3 70B",
       "display_name": "Llama 3.3 70B",
-      "eci": 126.27,
-      "eci_ci_low": 123.38,
-      "eci_ci_high": 128.82,
+      "eci": 126.28,
+      "eci_ci_low": 123.3,
+      "eci_ci_high": 129.14,
       "date": "2024-12-06",
       "organization": "Meta AI",
       "model_id": "meta-ai/llama-3.3-70b-instruct"
@@ -1151,9 +1151,9 @@
     {
       "model": "Claude 3 Opus",
       "display_name": "Claude 3 Opus",
-      "eci": 125.71,
-      "eci_ci_low": 122.91,
-      "eci_ci_high": 128.34,
+      "eci": 125.68,
+      "eci_ci_low": 122.83,
+      "eci_ci_high": 128.3,
       "date": "2024-02-29",
       "organization": "Anthropic",
       "model_id": "anthropic/claude-3-opus-20240229"
@@ -1161,39 +1161,39 @@
     {
       "model": "Gemini 1.5 Pro (May 2024)",
       "display_name": "Gemini 1.5 Pro (May 2024)",
-      "eci": 125.52,
-      "eci_ci_low": 122.45,
-      "eci_ci_high": 128.37,
+      "eci": 125.49,
+      "eci_ci_low": 122.27,
+      "eci_ci_high": 128.38,
       "date": "2024-05-14",
       "organization": "Google DeepMind",
       "model_id": "google-deepmind/gemini-1.5-pro-001"
     },
     {
-      "model": "Llama 3.1-70B",
-      "display_name": "Llama 3.1-70B",
-      "eci": 124.81,
-      "eci_ci_low": 121.81,
-      "eci_ci_high": 127.54,
-      "date": "2024-07-23",
-      "organization": "Meta AI",
-      "model_id": "meta-ai/llama-3.1-70b-instruct"
-    },
-    {
       "model": "Claude 3.5 Haiku",
       "display_name": "Claude 3.5 Haiku",
-      "eci": 124.79,
-      "eci_ci_low": 121.73,
-      "eci_ci_high": 127.55,
+      "eci": 124.77,
+      "eci_ci_low": 121.48,
+      "eci_ci_high": 127.69,
       "date": "2024-10-22",
       "organization": "Anthropic",
       "model_id": "anthropic/claude-3-5-haiku-20241022"
     },
     {
+      "model": "Llama 3.1-70B",
+      "display_name": "Llama 3.1-70B",
+      "eci": 124.76,
+      "eci_ci_low": 121.58,
+      "eci_ci_high": 127.58,
+      "date": "2024-07-23",
+      "organization": "Meta AI",
+      "model_id": "meta-ai/llama-3.1-70b-instruct"
+    },
+    {
       "model": "GPT-4o mini",
       "display_name": "GPT-4o mini",
-      "eci": 123.98,
-      "eci_ci_low": 120.74,
-      "eci_ci_high": 126.93,
+      "eci": 123.97,
+      "eci_ci_low": 120.75,
+      "eci_ci_high": 126.78,
       "date": "2024-07-18",
       "organization": "OpenAI",
       "model_id": "openai/gpt-4o-mini-2024-07-18"
@@ -1201,9 +1201,9 @@
     {
       "model": "Llama 3-70B",
       "display_name": "Llama 3-70B",
-      "eci": 121.56,
-      "eci_ci_low": 117.91,
-      "eci_ci_high": 124.84,
+      "eci": 121.51,
+      "eci_ci_low": 117.83,
+      "eci_ci_high": 124.8,
       "date": "2024-04-18",
       "organization": "Meta AI",
       "model_id": "meta-ai/meta-llama-3-70b"
@@ -1211,9 +1211,9 @@
     {
       "model": "Claude 3 Sonnet",
       "display_name": "Claude 3 Sonnet",
-      "eci": 119.85,
-      "eci_ci_low": 115.84,
-      "eci_ci_high": 123.38,
+      "eci": 119.83,
+      "eci_ci_low": 115.94,
+      "eci_ci_high": 123.46,
       "date": "2024-02-29",
       "organization": "Anthropic",
       "model_id": "anthropic/claude-3-sonnet-20240229"
@@ -1221,9 +1221,9 @@
     {
       "model": "Qwen2.5-Coder-32B",
       "display_name": "Qwen2.5-Coder-32B",
-      "eci": 118.99,
-      "eci_ci_low": 110.32,
-      "eci_ci_high": 127.56,
+      "eci": 118.73,
+      "eci_ci_low": 110.11,
+      "eci_ci_high": 127.26,
       "date": "2024-09-18",
       "organization": "Alibaba",
       "model_id": "alibaba/qwen2.5-coder-32b"
@@ -1231,9 +1231,9 @@
     {
       "model": "Claude 3 Haiku",
       "display_name": "Claude 3 Haiku",
-      "eci": 117.96,
-      "eci_ci_low": 113.87,
-      "eci_ci_high": 121.7,
+      "eci": 117.94,
+      "eci_ci_low": 113.74,
+      "eci_ci_high": 121.65,
       "date": "2024-03-07",
       "organization": "Anthropic",
       "model_id": "anthropic/claude-3-haiku-20240307"
@@ -1241,9 +1241,9 @@
     {
       "model": "Claude 2",
       "display_name": "Claude 2",
-      "eci": 117.45,
-      "eci_ci_low": 113.44,
-      "eci_ci_high": 121.3,
+      "eci": 117.37,
+      "eci_ci_low": 113.09,
+      "eci_ci_high": 121.21,
       "date": "2023-07-11",
       "organization": "Anthropic",
       "model_id": "anthropic/claude-2.0"
@@ -1251,9 +1251,9 @@
     {
       "model": "Mixtral 8x7B",
       "display_name": "Mixtral 8x7B",
-      "eci": 113.41,
-      "eci_ci_low": 108.85,
-      "eci_ci_high": 117.57,
+      "eci": 113.33,
+      "eci_ci_low": 108.52,
+      "eci_ci_high": 117.5,
       "date": "2023-12-11",
       "organization": "Mistral AI",
       "model_id": "mistral-ai/mixtral-8x7b-v0.1"
@@ -1261,9 +1261,9 @@
     {
       "model": "Gemma 2 9B",
       "display_name": "Gemma 2 9B",
-      "eci": 112.56,
-      "eci_ci_low": 107.23,
-      "eci_ci_high": 117.15,
+      "eci": 112.48,
+      "eci_ci_low": 107.06,
+      "eci_ci_high": 117.3,
       "date": "2024-06-24",
       "organization": "Google DeepMind",
       "model_id": "google-deepmind/gemma-2-9b"
@@ -1271,9 +1271,9 @@
     {
       "model": "Llama 3.1-8B",
       "display_name": "Llama 3.1-8B",
-      "eci": 111.07,
-      "eci_ci_low": 105.65,
-      "eci_ci_high": 115.73,
+      "eci": 111,
+      "eci_ci_low": 105.47,
+      "eci_ci_high": 115.87,
       "date": "2024-07-23",
       "organization": "Meta AI",
       "model_id": "meta-ai/llama-3.1-8b-instruct"
@@ -1281,9 +1281,9 @@
     {
       "model": "Llama 3-8B",
       "display_name": "Llama 3-8B",
-      "eci": 109.33,
-      "eci_ci_low": 104.18,
-      "eci_ci_high": 113.94,
+      "eci": 109.2,
+      "eci_ci_low": 103.56,
+      "eci_ci_high": 113.9,
       "date": "2024-04-18",
       "organization": "Meta AI",
       "model_id": "meta-ai/meta-llama-3-8b"
@@ -1291,9 +1291,9 @@
     {
       "model": "Qwen2.5-Coder (7B)",
       "display_name": "Qwen2.5-Coder (7B)",
-      "eci": 107.71,
-      "eci_ci_low": 98.42,
-      "eci_ci_high": 116.06,
+      "eci": 107.72,
+      "eci_ci_low": 98.21,
+      "eci_ci_high": 116.13,
       "date": "2024-09-18",
       "organization": "Alibaba",
       "model_id": "alibaba/qwen2.5-coder-7b"
@@ -1301,9 +1301,9 @@
     {
       "model": "Falcon-180B",
       "display_name": "Falcon-180B",
-      "eci": 107.36,
-      "eci_ci_low": 98.61,
-      "eci_ci_high": 115.4,
+      "eci": 107.18,
+      "eci_ci_low": 98.51,
+      "eci_ci_high": 115.27,
       "date": "2023-09-06",
       "organization": "Technology Innovation Institute",
       "model_id": "technology-innovation-institute/falcon-180b"
@@ -1311,9 +1311,9 @@
     {
       "model": "Llama 2-70B",
       "display_name": "Llama 2-70B",
-      "eci": 106.07,
-      "eci_ci_low": 100.18,
-      "eci_ci_high": 111.32,
+      "eci": 105.96,
+      "eci_ci_low": 99.91,
+      "eci_ci_high": 111.21,
       "date": "2023-07-18",
       "organization": "Meta AI",
       "model_id": "meta-ai/llama-2-70b-hf"
@@ -1321,9 +1321,9 @@
     {
       "model": "Gemma 7B",
       "display_name": "Gemma 7B",
-      "eci": 103.68,
-      "eci_ci_low": 96.24,
-      "eci_ci_high": 110.2,
+      "eci": 103.4,
+      "eci_ci_low": 95.64,
+      "eci_ci_high": 109.98,
       "date": "2024-02-21",
       "organization": "Google DeepMind",
       "model_id": "google-deepmind/gemma-7b"
@@ -1331,9 +1331,9 @@
     {
       "model": "Mistral 7B v0.1",
       "display_name": "Mistral 7B v0.1",
-      "eci": 103.29,
-      "eci_ci_low": 96.07,
-      "eci_ci_high": 109.83,
+      "eci": 102.94,
+      "eci_ci_low": 95.13,
+      "eci_ci_high": 109.46,
       "date": "2023-09-27",
       "organization": "Mistral AI",
       "model_id": "mistral-ai/mistral-7b-v0.1"
@@ -1341,9 +1341,9 @@
     {
       "model": "Qwen-14B",
       "display_name": "Qwen-14B",
-      "eci": 102.25,
-      "eci_ci_low": 94.07,
-      "eci_ci_high": 109.68,
+      "eci": 102.04,
+      "eci_ci_low": 93.31,
+      "eci_ci_high": 109.47,
       "date": "2023-09-24",
       "organization": "Alibaba",
       "model_id": "alibaba/qwen-14b"
@@ -1351,9 +1351,9 @@
     {
       "model": "LLaMA-65B",
       "display_name": "LLaMA-65B",
-      "eci": 101.98,
-      "eci_ci_low": 94.08,
-      "eci_ci_high": 109.13,
+      "eci": 101.83,
+      "eci_ci_low": 93.27,
+      "eci_ci_high": 108.95,
       "date": "2023-02-24",
       "organization": "Meta AI",
       "model_id": "meta-ai/llama-65b"
@@ -1361,39 +1361,39 @@
     {
       "model": "Nemotron-4 15B",
       "display_name": "Nemotron-4 15B",
-      "eci": 99.77,
-      "eci_ci_low": 90.79,
-      "eci_ci_high": 107.67,
+      "eci": 99.47,
+      "eci_ci_low": 90.26,
+      "eci_ci_high": 107.17,
       "date": "2024-02-26",
       "organization": "Nvidia",
       "model_id": "nvidia/nemotron-4-15b"
     },
     {
-      "model": "LLaMA-33B",
-      "display_name": "LLaMA-33B",
-      "eci": 97.07,
-      "eci_ci_low": 87.78,
-      "eci_ci_high": 105,
-      "date": "2023-02-24",
-      "organization": "Meta AI",
-      "model_id": "meta-ai/llama-33b"
-    },
-    {
       "model": "Llama 2-13B",
       "display_name": "Llama 2-13B",
-      "eci": 97.02,
-      "eci_ci_low": 88.18,
-      "eci_ci_high": 104.81,
+      "eci": 96.82,
+      "eci_ci_low": 87.81,
+      "eci_ci_high": 104.46,
       "date": "2023-07-18",
       "organization": "Meta AI",
       "model_id": "meta-ai/llama-2-13b"
     },
     {
+      "model": "LLaMA-33B",
+      "display_name": "LLaMA-33B",
+      "eci": 96.81,
+      "eci_ci_low": 87.4,
+      "eci_ci_high": 104.82,
+      "date": "2023-02-24",
+      "organization": "Meta AI",
+      "model_id": "meta-ai/llama-33b"
+    },
+    {
       "model": "Phi-2",
       "display_name": "Phi-2",
-      "eci": 96.78,
-      "eci_ci_low": 87.5,
-      "eci_ci_high": 104.77,
+      "eci": 96.58,
+      "eci_ci_low": 86.85,
+      "eci_ci_high": 104.63,
       "date": "2023-12-12",
       "organization": "Microsoft",
       "model_id": "microsoft/phi-2"
@@ -1401,9 +1401,9 @@
     {
       "model": "Yi 6B",
       "display_name": "Yi 6B",
-      "eci": 94.93,
-      "eci_ci_low": 85,
-      "eci_ci_high": 103.65,
+      "eci": 94.74,
+      "eci_ci_low": 84.86,
+      "eci_ci_high": 103.19,
       "date": "2023-11-22",
       "organization": "01.AI",
       "model_id": "01.ai/yi-6b"
@@ -1411,9 +1411,9 @@
     {
       "model": "Llama 2-34B",
       "display_name": "Llama 2-34B",
-      "eci": 94.63,
-      "eci_ci_low": 85.1,
-      "eci_ci_high": 102.95,
+      "eci": 94.32,
+      "eci_ci_low": 84.13,
+      "eci_ci_high": 103.05,
       "date": "2023-07-18",
       "organization": "Meta AI",
       "model_id": "meta-ai/llama-2-34b"
@@ -1421,9 +1421,9 @@
     {
       "model": "Baichuan2-13B",
       "display_name": "Baichuan2-13B",
-      "eci": 92.53,
-      "eci_ci_low": 82.14,
-      "eci_ci_high": 101.46,
+      "eci": 92.18,
+      "eci_ci_low": 80.9,
+      "eci_ci_high": 101.44,
       "date": "2023-09-06",
       "organization": "Baichuan",
       "model_id": "baichuan/baichuan-2-13b-base"
@@ -1431,9 +1431,9 @@
     {
       "model": "Falcon-40B",
       "display_name": "Falcon-40B",
-      "eci": 91.56,
-      "eci_ci_low": 81.52,
-      "eci_ci_high": 100.71,
+      "eci": 91.19,
+      "eci_ci_low": 80.56,
+      "eci_ci_high": 100.26,
       "date": "2023-05-25",
       "organization": "Technology Innovation Institute",
       "model_id": "technology-innovation-institute/falcon-40b"
@@ -1441,9 +1441,9 @@
     {
       "model": "Qwen-7B",
       "display_name": "Qwen-7B",
-      "eci": 89.87,
-      "eci_ci_low": 79,
-      "eci_ci_high": 99.32,
+      "eci": 89.61,
+      "eci_ci_low": 78.41,
+      "eci_ci_high": 98.98,
       "date": "2023-09-28",
       "organization": "Alibaba",
       "model_id": "alibaba/qwen-7b"
@@ -1451,9 +1451,9 @@
     {
       "model": "Qwen2.5-Coder (1.5B)",
       "display_name": "Qwen2.5-Coder (1.5B)",
-      "eci": 89.86,
-      "eci_ci_low": 77.07,
-      "eci_ci_high": 100.29,
+      "eci": 89.53,
+      "eci_ci_low": 76.46,
+      "eci_ci_high": 100.34,
       "date": "2024-09-18",
       "organization": "Alibaba",
       "model_id": "alibaba/qwen2.5-coder-1.5b"
@@ -1461,9 +1461,9 @@
     {
       "model": "LLaMA-13B",
       "display_name": "LLaMA-13B",
-      "eci": 86.12,
-      "eci_ci_low": 74.86,
-      "eci_ci_high": 95.98,
+      "eci": 85.82,
+      "eci_ci_low": 74.28,
+      "eci_ci_high": 96.05,
       "date": "2023-02-24",
       "organization": "Meta AI",
       "model_id": "meta-ai/llama-13b"
@@ -1471,9 +1471,9 @@
     {
       "model": "MPT-30B",
       "display_name": "MPT-30B",
-      "eci": 86.06,
-      "eci_ci_low": 74.24,
-      "eci_ci_high": 95.88,
+      "eci": 85.82,
+      "eci_ci_low": 74.27,
+      "eci_ci_high": 95.78,
       "date": "2023-06-22",
       "organization": "MosaicML",
       "model_id": "mosaicml/mpt-30b"
@@ -1481,9 +1481,9 @@
     {
       "model": "Llama 2-7B",
       "display_name": "Llama 2-7B",
-      "eci": 84.13,
-      "eci_ci_low": 72.37,
-      "eci_ci_high": 94.52,
+      "eci": 83.78,
+      "eci_ci_low": 71.38,
+      "eci_ci_high": 94.04,
       "date": "2023-07-18",
       "organization": "Meta AI",
       "model_id": "meta-ai/llama-2-7b"
@@ -1491,9 +1491,9 @@
     {
       "model": "LLaMA-7B",
       "display_name": "LLaMA-7B",
-      "eci": 78.4,
-      "eci_ci_low": 65.48,
-      "eci_ci_high": 89.69,
+      "eci": 77.94,
+      "eci_ci_low": 64.23,
+      "eci_ci_high": 89.42,
       "date": "2023-02-24",
       "organization": "Meta AI",
       "model_id": "meta-ai/llama-7b"
@@ -1501,9 +1501,9 @@
     {
       "model": "Gemma 2B",
       "display_name": "Gemma 2B",
-      "eci": 76.76,
-      "eci_ci_low": 63.11,
-      "eci_ci_high": 88.83,
+      "eci": 76.19,
+      "eci_ci_low": 61.91,
+      "eci_ci_high": 88.4,
       "date": "2024-02-21",
       "organization": "Google DeepMind",
       "model_id": "google-deepmind/gemma-2b"
@@ -1511,8 +1511,8 @@
     {
       "model": "MPT-7B",
       "display_name": "MPT-7B",
-      "eci": 74.62,
-      "eci_ci_low": 60.5,
+      "eci": 74.13,
+      "eci_ci_low": 59.61,
       "eci_ci_high": 86.75,
       "date": "2023-05-05",
       "organization": "MosaicML",
@@ -1521,9 +1521,9 @@
     {
       "model": "Falcon-7B",
       "display_name": "Falcon-7B",
-      "eci": 74.37,
-      "eci_ci_low": 60.46,
-      "eci_ci_high": 86.53,
+      "eci": 73.77,
+      "eci_ci_low": 58.87,
+      "eci_ci_high": 86.45,
       "date": "2023-04-24",
       "organization": "Technology Innovation Institute",
       "model_id": "technology-innovation-institute/falcon-7b"
@@ -1531,9 +1531,9 @@
     {
       "model": "XGen-7B",
       "display_name": "XGen-7B",
-      "eci": 71.48,
-      "eci_ci_low": 56.02,
-      "eci_ci_high": 84.77,
+      "eci": 71,
+      "eci_ci_low": 53.49,
+      "eci_ci_high": 84.92,
       "date": "2023-06-27",
       "organization": "Salesforce",
       "model_id": "salesforce/xgen-7b-8k-base"
@@ -1541,9 +1541,9 @@
     {
       "model": "Phi-1.5",
       "display_name": "Phi-1.5",
-      "eci": 69.67,
-      "eci_ci_low": 53,
-      "eci_ci_high": 84.23,
+      "eci": 69.15,
+      "eci_ci_low": 50.68,
+      "eci_ci_high": 83.78,
       "date": "2023-09-11",
       "organization": "Microsoft",
       "model_id": "microsoft/phi-1-5"
@@ -1551,9 +1551,9 @@
     {
       "model": "Cerebras-GPT-13B",
       "display_name": "Cerebras-GPT-13B",
-      "eci": 50.63,
-      "eci_ci_low": 29.26,
-      "eci_ci_high": 69.35,
+      "eci": 49.95,
+      "eci_ci_low": 27.16,
+      "eci_ci_high": 68.66,
       "date": "2023-03-20",
       "organization": "Cerebras Systems",
       "model_id": "cerebras-systems/cerebras-gpt-13b"
