@@ -622,7 +622,6 @@
     "anthropic/claude-sonnet-4-6",
     "deepseek/deepseek-deepseek-v3.2",
     "google-deepmind/gemini-2.5-flash",
-    "google-deepmind/gemini-2.5-flash-preview-09-2025",
     "google-deepmind/gemini-3-flash-preview",
     "google-deepmind/gemini-3-pro-preview",
     "google-deepmind/gemini-3.1-pro-preview",
